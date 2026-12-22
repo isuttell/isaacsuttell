@@ -42,6 +42,14 @@ export default function Home() {
               >
                 Side projects
               </h2>
+              <a
+                href="https://pandaslop.games/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="portfolio-link"
+              >
+                Panda Slop Games <span aria-hidden="true">↗</span>
+              </a>
             </div>
             <div className="grid gap-10 md:grid-cols-2 md:gap-8">
               {sideProjects.map((project) => (

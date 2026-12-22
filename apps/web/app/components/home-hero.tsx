@@ -105,8 +105,12 @@ export function HomeHero() {
           .
         </p>
         <p className="mt-4 font-sans text-[17px] leading-[1.7] text-foreground/75 md:text-lg">
-          Away from that work, I photograph the night sky and make games and interactive
-          simulations.
+          Away from that work, I photograph the night sky, build interactive simulations, and make
+          games as{' '}
+          <a href="https://pandaslop.games/" className={inlineLinkStyles}>
+            Panda Slop Games
+          </a>
+          .
         </p>
         <div className="mt-7 flex flex-wrap gap-x-7 gap-y-4">
           <Link href="/about" className="portfolio-link">
