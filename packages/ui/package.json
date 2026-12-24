@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/react": "^19",
-    "eslint": "^9",
+    "eslint": "^9.39.5",
     "typescript": "^5"
   }
 }
