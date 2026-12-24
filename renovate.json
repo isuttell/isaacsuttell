@@ -5,7 +5,7 @@
   ],
   "packageRules": [
     {
-      "matchPackageNames": ["next"],
+      "matchPackageNames": ["next", "convex", "@convex-dev/auth", "@auth/core"],
       "groupName": null,
       "automerge": false,
       "dependencyDashboardApproval": true
