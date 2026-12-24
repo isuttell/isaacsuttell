@@ -11,13 +11,13 @@
   },
   "dependencies": {
     "@auth/core": "0.41.3",
-    "@convex-dev/auth": "^0.0.100",
-    "convex": "^1.52.0"
+    "@convex-dev/auth": "0.0.100",
+    "convex": "1.52.0"
   },
   "devDependencies": {
-    "@types/node": "^20",
-    "convex-test": "^0.0.41",
-    "typescript": "^5",
-    "vitest": "^4.1.12"
+    "@types/node": "20.19.43",
+    "convex-test": "0.0.41",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
   }
 }
