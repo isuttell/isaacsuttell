@@ -18,8 +18,8 @@
     "react-dom": "^19"
   },
   "devDependencies": {
-    "@types/react": "^19",
-    "eslint": "^9.39.5",
-    "typescript": "^5"
+    "@types/react": "19.3.4",
+    "eslint": "9.39.5",
+    "typescript": "5.9.3"
   }
 }

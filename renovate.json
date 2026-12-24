@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>zaks-io/.github//presets/renovate/v1/automerge#0a5a6ad1496b08ca691886e4b9f9a2550d49cd13"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": ["next", "convex", "@convex-dev/auth", "@auth/core"],
+      "groupName": null,
+      "automerge": false,
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchFileNames": ["**"],
+      "automerge": false
+    }
+  ],
+  "lockFileMaintenance": {
+    "automerge": false
+  }
+}
